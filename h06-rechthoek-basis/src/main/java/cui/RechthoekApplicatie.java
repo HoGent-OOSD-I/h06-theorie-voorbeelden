@@ -10,6 +10,8 @@ public class RechthoekApplicatie {
 	}
 			
 	private void werkMetPassByValue() {
+		Rechthoek rechthoek1 = new Rechthoek(10, 10, new Coordinaat(100, 0));
+		Rechthoek rechthoek2 = new Rechthoek(300, 300, new Coordinaat(0, 0));
 		
 		double argLengte = 33;
 		double argBreedte = 33;
@@ -26,8 +28,8 @@ public class RechthoekApplicatie {
 		mijnRechthoek.verschuif("boven", 5 * 2 + afstand);
 		mijnRechthoek.verschuif("bo" + "ven", mijnRechthoek.geefXpos()); // <1>
 
-		// voorbeeld: doorgeven van een referentievariabele, i.e. een referentie naar
-		// een Coordinaat-object
+		// voorbeeld: doorgeven van een referentievariabele, i.e. een referentie
+		// naar een Coordinaat-object
 		System.out.println("Voor aanroep");
 		System.out.println(String.format("  argCoordinaat: %s", argCoordinaat));
 		System.out.println(String.format("  argLengte: %.2f", argLengte));
